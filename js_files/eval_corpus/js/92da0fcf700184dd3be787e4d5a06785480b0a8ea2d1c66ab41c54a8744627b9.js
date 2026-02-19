@@ -1,0 +1,9 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+class C2 extends /9[\cA]/msg.constructor {
+
+}
+FuzzerInjectionPoint(3);
+new C2();

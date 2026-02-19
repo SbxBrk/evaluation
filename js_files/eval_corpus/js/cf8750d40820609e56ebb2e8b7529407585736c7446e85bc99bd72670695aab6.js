@@ -1,0 +1,203 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function F3(a5) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.a = a5;
+
+}
+
+new F3(0.6805209138091398);
+
+new F3(Infinity);
+
+new Uint8ClampedArray(2);
+
+const v14 = -Infinity;
+
+v14 / v14;
+
+Array(12);
+
+new Float32Array(4096);
+
+new BigUint64Array(9);
+
+let v28 = 9007199254740992;
+
+const v30 = { 1073741825: -1.6992212676582271e+308 };
+
+const v34 = new Uint8ClampedArray(6);
+
+class C35 extends Int16Array {
+
+    constructor(a37, a38) {
+
+        super(v34);
+
+    }
+
+}
+
+new C35(Uint8ClampedArray, C35);
+
+function f40() {
+
+    v28--;
+
+    try { __proto__.constructor(); } catch (e) {}
+
+    -(undefined >>> undefined);
+
+    __proto__?.constructor;
+
+    function f48(a49, a50, a51) {
+
+    }
+
+    f48.d = f48;
+
+    return f40;
+
+}
+
+f40();
+
+f40();
+
+const v54 = [-3.0,-773.4788832526453,-734.2912103010619,-606.9553478437184,-5.0,Infinity,-1e-15,-339.9225471978515];
+
+const v55 = [-1000000000000.0,-1000000.0,-1.4219258117165311e+308];
+
+const v56 = [1.1634808424622476e+308,-3.0];
+
+const v62 = {
+
+    toString(a59) {
+
+        a59.toString(v54);
+
+        for (const v61 of v56) {
+
+            a59 *= v55;
+
+        }
+
+        return Symbol;
+
+    },
+
+};
+
+%OptimizeMaglevOnNextCall(f40);
+
+f40();
+
+const v64 = { maxByteLength: 10000 };
+
+let v66 = new WebAssembly.Global({ value: "f32", mutable: false }, 5.0);
+
+const v70 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x05,
+
+    0x01, 0x60, 0x01, 0x7D, 0x00, 0x02, 0x19, 0x01, 0x07, 0x69,
+
+    0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0C, 0x69, 0x6D, 0x70,
+
+    0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F, 0x76, 0x36, 0x36, 0x03,
+
+    0x7D, 0x00, 0x03, 0x02, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05,
+
+    0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x0C, 0x02, 0x02, 0x77,
+
+    0x30, 0x00, 0x00, 0x03, 0x77, 0x67, 0x30, 0x03, 0x00, 0x09,
+
+    0x01, 0x00, 0x0A, 0x0A, 0x01, 0x08, 0x01, 0x01, 0x7D, 0x23,
+
+    0x00, 0x21, 0x01, 0x0B,
+
+])),
+
+{ imports: {
+
+    import_0_v66: v66,
+
+} });
+
+new ArrayBuffer(1667, v64);
+
+new Uint16Array();
+
+new Int32Array();
+
+function F78(a80, a81, a82, a83) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.e = a83;
+
+}
+
+new F78();
+
+new F78(257, 342, 342, 257);
+
+const v86 = %WasmArray();
+
+function* f92(a93, a94, a95) {
+
+    using v96 = "number";
+
+    yield* a95;
+
+    return v96;
+
+}
+
+Math.abs();
+
+Math.max(-65485);
+
+Math.ceil(-1024);
+
+-1024 + -727.8043879201015;
+
+function F106(a108, a109) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    const v119 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x09,
+
+        0x01, 0x60, 0x05, 0x7D, 0x7F, 0x7F, 0x7C, 0x7F, 0x00, 0x03,
+
+        0x02, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05, 0x01, 0x00, 0x06,
+
+        0x01, 0x00, 0x07, 0x06, 0x01, 0x02, 0x77, 0x30, 0x00, 0x00,
+
+        0x09, 0x01, 0x00, 0x0A, 0x33, 0x01, 0x31, 0x03, 0x01, 0x7C,
+
+        0x01, 0x7B, 0x01, 0x7B, 0x44, 0x37, 0xED, 0xBD, 0xA4, 0x52,
+
+        0x11, 0xEC, 0x7F, 0x21, 0x05, 0xFD, 0x0C, 0x08, 0x35, 0x80,
+
+        0x61, 0x86, 0x99, 0x73, 0xF4, 0xD5, 0xD6, 0xCB, 0xDC, 0x08,
+
+        0xB1, 0xFF, 0xD4, 0x21, 0x06, 0x20, 0x06, 0x20, 0x06, 0xFD,
+
+        0xF2, 0x01, 0x01, 0x21, 0x07, 0x0B,
+
+    ])));
+
+    v119.exports.w0();
+
+}
+
+new F106();
+
+new F106();

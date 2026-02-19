@@ -1,0 +1,158 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f3(a4, a5, a6) {
+FuzzerInjectionPoint(2);
+    a5 ?? a5;
+FuzzerInjectionPoint(3);
+    const v8 = a4 ?? a4;
+FuzzerInjectionPoint(4);
+    v8 ?? v8;
+FuzzerInjectionPoint(5);
+    const v10 = a5 ?? a5;
+FuzzerInjectionPoint(6);
+    v10 ?? v10;
+FuzzerInjectionPoint(7);
+    const v12 = v10 ?? v10;
+FuzzerInjectionPoint(8);
+    v12 ?? v12;
+FuzzerInjectionPoint(9);
+    const v14 = a4 ?? a4;
+FuzzerInjectionPoint(10);
+    v14 ?? v14;
+FuzzerInjectionPoint(11);
+    const v16 = a5 ?? a5;
+FuzzerInjectionPoint(12);
+    const v17 = [5.0,-5.0];
+FuzzerInjectionPoint(13);
+    try { v17.toLocaleString(); } catch (e) {}
+FuzzerInjectionPoint(14);
+    let v19 = undefined;
+FuzzerInjectionPoint(15);
+    function f20() {
+FuzzerInjectionPoint(16);
+        v19--;
+FuzzerInjectionPoint(17);
+        let v23;
+FuzzerInjectionPoint(18);
+        try { v23 = Uint8ClampedArray(a5); } catch (e) {}
+FuzzerInjectionPoint(19);
+        return v23;
+FuzzerInjectionPoint(20);
+    }
+FuzzerInjectionPoint(21);
+    f20();
+FuzzerInjectionPoint(22);
+    const v25 = v16 ?? v16;
+FuzzerInjectionPoint(23);
+    const v26 = v16 ?? v16;
+FuzzerInjectionPoint(24);
+    const v27 = v26 ?? v26;
+FuzzerInjectionPoint(25);
+    v27 ?? v27;
+FuzzerInjectionPoint(26);
+    const v29 = a6 ?? a6;
+FuzzerInjectionPoint(27);
+    v29 ?? v29;
+FuzzerInjectionPoint(28);
+    const v31 = v29 ?? v29;
+FuzzerInjectionPoint(29);
+    v31 ?? v31;
+FuzzerInjectionPoint(30);
+    const v33 = v29 ?? v29;
+FuzzerInjectionPoint(31);
+    v33 ?? v33;
+FuzzerInjectionPoint(32);
+    v33 ?? v33;
+FuzzerInjectionPoint(33);
+    const v36 = a4 ?? a4;
+FuzzerInjectionPoint(34);
+    v36 ?? v36;
+FuzzerInjectionPoint(35);
+    const v41 = v36 ?? v36;
+FuzzerInjectionPoint(36);
+    v41 ?? v41;
+FuzzerInjectionPoint(37);
+    const v43 = a4 ?? a4;
+FuzzerInjectionPoint(38);
+    v43 ?? v43;
+FuzzerInjectionPoint(39);
+    const v45 = v43 ?? v43;
+FuzzerInjectionPoint(40);
+    for (let v46 = 0; v46 < 5; v46++) {
+FuzzerInjectionPoint(41);
+        Math.ceil(v25);
+FuzzerInjectionPoint(42);
+    }
+FuzzerInjectionPoint(43);
+    v45 ?? v45;
+FuzzerInjectionPoint(44);
+    const v50 = v45 ?? v45;
+FuzzerInjectionPoint(45);
+    v50 ?? v50;
+FuzzerInjectionPoint(46);
+    const v52 = v43 ?? v43;
+FuzzerInjectionPoint(47);
+    v52 ?? v52;
+FuzzerInjectionPoint(48);
+    const v54 = a5 ?? a5;
+FuzzerInjectionPoint(49);
+    v54 ?? v54;
+FuzzerInjectionPoint(50);
+    v54 ?? v54;
+FuzzerInjectionPoint(51);
+    v54 ?? v54;
+FuzzerInjectionPoint(52);
+    const v58 = v54 ?? v54;
+FuzzerInjectionPoint(53);
+    v58 ?? v58;
+FuzzerInjectionPoint(54);
+    const v60 = v58 ?? v58;
+FuzzerInjectionPoint(55);
+    const v61 = v60 ?? v60;
+FuzzerInjectionPoint(56);
+    v61 ?? v61;
+FuzzerInjectionPoint(57);
+    v58 ?? v58;
+FuzzerInjectionPoint(58);
+    v58 ?? v58;
+FuzzerInjectionPoint(59);
+    const v65 = v58 ?? v58;
+FuzzerInjectionPoint(60);
+    v65 ?? v65;
+FuzzerInjectionPoint(61);
+    const v67 = a5 ?? a5;
+FuzzerInjectionPoint(62);
+    v67 ?? v67;
+FuzzerInjectionPoint(63);
+    BigUint64Array ?? BigUint64Array;
+FuzzerInjectionPoint(64);
+    BigUint64Array ?? BigUint64Array;
+FuzzerInjectionPoint(65);
+    BigUint64Array ?? BigUint64Array;
+FuzzerInjectionPoint(66);
+    const v72 = `
+FuzzerInjectionPoint(67);
+        function f73(a74, a75) {
+FuzzerInjectionPoint(68);
+            return f73;
+FuzzerInjectionPoint(69);
+        }
+FuzzerInjectionPoint(70);
+    `;
+FuzzerInjectionPoint(71);
+    eval(v72);
+FuzzerInjectionPoint(72);
+    return -5.778519726857723;
+FuzzerInjectionPoint(73);
+}
+FuzzerInjectionPoint(74);
+f3();
+FuzzerInjectionPoint(75);
+const v79 = f3();
+FuzzerInjectionPoint(76);
+%OptimizeFunctionOnNextCall(f3);
+FuzzerInjectionPoint(77);
+f3(BigUint64Array, v79, WeakMap);
+FuzzerInjectionPoint(78);

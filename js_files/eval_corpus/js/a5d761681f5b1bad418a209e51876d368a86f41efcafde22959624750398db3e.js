@@ -1,0 +1,139 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f1(a2, a3, a4) {
+
+    class C5 {
+
+    }
+
+    const v6 = {};
+
+    class C7 {
+
+    }
+
+    function f8() {
+
+    }
+
+    const v12 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x09,
+
+        0x02, 0x60, 0x00, 0x01, 0x6F, 0x60, 0x01, 0x7D, 0x00, 0x02,
+
+        0x17, 0x01, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+        0x0B, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+        0x76, 0x38, 0x00, 0x00, 0x03, 0x02, 0x01, 0x01, 0x04, 0x01,
+
+        0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06, 0x01,
+
+        0x02, 0x77, 0x30, 0x00, 0x01, 0x09, 0x01, 0x00, 0x0A, 0x0A,
+
+        0x01, 0x08, 0x01, 0x01, 0x6F, 0x10, 0x00, 0x21, 0x01, 0x0B,
+
+    ])),
+
+    { imports: {
+
+        import_0_v8: f8,
+
+    } });
+
+    function F13() {
+
+        if (!new.target) { throw 'must be called with new'; }
+
+    }
+
+    let v16;
+
+    try {
+
+    const t0 = -0.0;
+
+    v16 = t0(F13);
+
+    } catch (e) {}
+
+    v16 ?? v16;
+
+    const v18 = {};
+
+    const v21 = new Uint32Array(3127);
+
+    const v23 = new BigInt64Array();
+
+    function f24() {
+
+        return v21;
+
+    }
+
+    const v25 = [33223,536870887,-9007199254740992,-1819242033,-135860958,9223372036854775807,-1,-941234646,-1073741824,-32732];
+
+    const v26 = {};
+
+    function F27(a29, a30) {
+
+        if (!new.target) { throw 'must be called with new'; }
+
+    }
+
+    F27.b = F27;
+
+    const v32 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x04,
+
+        0x01, 0x60, 0x00, 0x00, 0x03, 0x02, 0x01, 0x00, 0x04, 0x01,
+
+        0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06, 0x01,
+
+        0x02, 0x77, 0x30, 0x00, 0x00, 0x09, 0x01, 0x00, 0x0A, 0x04,
+
+        0x01, 0x02, 0x00, 0x0B,
+
+    ])));
+
+    v25.h = v25;
+
+    async function* f33(a34, a35, a36) {
+
+        yield* a36;
+
+        return a34;
+
+    }
+
+    function f37() {
+
+        return Uint32Array;
+
+    }
+
+    f37();
+
+    f33();
+
+    function f40(a41, a42, a43, a44) {
+
+        return f40;
+
+    }
+
+    let v45 = f40(256, 256, v23);
+
+    [v45,f24,...BigInt64Array] = f24();
+
+    return f1;
+
+}
+
+const v50 = new Worker(f1, { type: "function" });
+
+v50.getMessage(v50, v50, Uint32Array);

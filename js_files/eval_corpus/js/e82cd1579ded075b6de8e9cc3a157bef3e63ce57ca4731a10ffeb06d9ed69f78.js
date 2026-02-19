@@ -1,0 +1,73 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v0 = [0.19705995978634172,1.548435732020528e+308];
+
+const v1 = [-954904.0945949676,1.4114061769772011e+308,1.0,0.526517162007732,-1000000000.0,-0.0,-1e-15,-2.2250738585072014e-308];
+
+const v2 = [0.9327349969302018,0.6707215736133214,-1.7976931348623157e+308];
+
+[-2147483648,127,8,20710,-9007199254740992,268435440,4294967297,1073741824,2038232776];
+
+const v6 = /NBsa|bc(8pU?)/ugy;
+
+v0[v2];
+
+const v10 = /foo[z]*/usgi;
+
+/(V)/mugy;
+
+class C12 {
+
+    constructor(a14, a15, a16) {
+
+        function f17() {
+
+        }
+
+        const v21 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+            0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x09,
+
+            0x02, 0x60, 0x00, 0x01, 0x6F, 0x60, 0x01, 0x7C, 0x00, 0x02,
+
+            0x18, 0x01, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+            0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+            0x76, 0x31, 0x37, 0x00, 0x00, 0x03, 0x02, 0x01, 0x01, 0x04,
+
+            0x01, 0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06,
+
+            0x01, 0x02, 0x77, 0x30, 0x00, 0x01, 0x09, 0x01, 0x00, 0x0A,
+
+            0x0A, 0x01, 0x08, 0x01, 0x01, 0x6F, 0x10, 0x00, 0x21, 0x01,
+
+            0x0B,
+
+        ])),
+
+        { imports: {
+
+            import_0_v17: f17,
+
+        } });
+
+        v21.exports.w0();
+
+        f17();
+
+    }
+
+}
+
+new C12(v6, v10, C12);
+
+[v1,13];
+
+new C12();
+
+const v28 = %WasmStruct();
+
+gc();

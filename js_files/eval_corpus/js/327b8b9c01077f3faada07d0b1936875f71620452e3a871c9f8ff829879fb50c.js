@@ -1,0 +1,9 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+class C0 {
+
+}
+FuzzerInjectionPoint(3);
+Math.log10(C0 ^ C0);

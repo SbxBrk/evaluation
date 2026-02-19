@@ -1,0 +1,129 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+class C3 {
+
+    #c = 8;
+
+    #d = 137426954;
+
+    set f(a5) {
+FuzzerInjectionPoint(5);
+        let v4 = this;
+FuzzerInjectionPoint(6);
+        v4 = a5;
+FuzzerInjectionPoint(7);
+        {
+FuzzerInjectionPoint(8);
+            function f9() {
+FuzzerInjectionPoint(9);
+            }
+FuzzerInjectionPoint(10);
+        }
+FuzzerInjectionPoint(11);
+    }
+
+    static {
+FuzzerInjectionPoint(13);
+        this.e = this;
+FuzzerInjectionPoint(14);
+        for (let v11 = 0; v11 < 96; v11++) {
+FuzzerInjectionPoint(15);
+            let v12;
+FuzzerInjectionPoint(16);
+            try { v12 = this(v11, 137426954, v11); } catch (e) {}
+FuzzerInjectionPoint(17);
+            v12 ?? v12;
+FuzzerInjectionPoint(18);
+            new Float32Array(869);
+FuzzerInjectionPoint(19);
+            Float64Array.d = Float64Array;
+FuzzerInjectionPoint(20);
+            new Float64Array(3);
+FuzzerInjectionPoint(21);
+            new Int8Array(7);
+FuzzerInjectionPoint(22);
+        }
+FuzzerInjectionPoint(23);
+    }
+
+}
+FuzzerInjectionPoint(25);
+const v23 = new C3();
+FuzzerInjectionPoint(26);
+const v24 = v23?.constructor;
+FuzzerInjectionPoint(27);
+try { new v24(); } catch (e) {}
+FuzzerInjectionPoint(28);
+new C3();
+FuzzerInjectionPoint(29);
+new C3();
+FuzzerInjectionPoint(30);
+[1e-15,0.9531381003102163];
+FuzzerInjectionPoint(31);
+let v29 = 3791;
+FuzzerInjectionPoint(32);
+v29--;
+FuzzerInjectionPoint(33);
+new BigInt64Array(v29);
+FuzzerInjectionPoint(34);
+new Int16Array(4096);
+FuzzerInjectionPoint(35);
+Uint8ClampedArray.name;
+FuzzerInjectionPoint(36);
+new Uint8ClampedArray(232);
+FuzzerInjectionPoint(37);
+function f40() {
+FuzzerInjectionPoint(38);
+    return f40;
+FuzzerInjectionPoint(39);
+}
+FuzzerInjectionPoint(40);
+try { f40(); } catch (e) {}
+FuzzerInjectionPoint(41);
+const v48 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x13,
+
+    0x04, 0x60, 0x00, 0x01, 0x70, 0x60, 0x00, 0x01, 0x6F, 0x60,
+
+    0x01, 0x7D, 0x01, 0x6F, 0x60, 0x02, 0x7D, 0x7C, 0x00, 0x02,
+
+    0x46, 0x03, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+    0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+    0x76, 0x34, 0x30, 0x00, 0x00, 0x07, 0x69, 0x6D, 0x70, 0x6F,
+
+    0x72, 0x74, 0x73, 0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74,
+
+    0x5F, 0x31, 0x5F, 0x76, 0x34, 0x32, 0x00, 0x01, 0x07, 0x69,
+
+    0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0C, 0x69, 0x6D, 0x70,
+
+    0x6F, 0x72, 0x74, 0x5F, 0x32, 0x5F, 0x76, 0x34, 0x32, 0x00,
+
+    0x02, 0x03, 0x02, 0x01, 0x03, 0x04, 0x04, 0x01, 0x70, 0x00,
+
+    0x0A, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x0C, 0x02,
+
+    0x02, 0x77, 0x30, 0x00, 0x03, 0x03, 0x77, 0x74, 0x30, 0x01,
+
+    0x00, 0x09, 0x0D, 0x01, 0x02, 0x00, 0x41, 0x00, 0x0B, 0x00,
+
+    0x05, 0x00, 0x01, 0x01, 0x01, 0x01, 0x0A, 0x0C, 0x01, 0x0A,
+
+    0x01, 0x01, 0x6F, 0x20, 0x00, 0x10, 0x02, 0x21, 0x02, 0x0B,
+
+])),
+
+{ imports: {
+
+    import_0_v40: f40,
+
+    import_1_v42: gc,
+
+    import_2_v42: gc,
+
+} });

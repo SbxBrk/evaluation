@@ -1,0 +1,16 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v2 = String.fromCodePoint(65536);
+FuzzerInjectionPoint(2);
+try {
+FuzzerInjectionPoint(3);
+    eval(v2);
+FuzzerInjectionPoint(4);
+} catch(e6) {
+FuzzerInjectionPoint(5);
+    Date.parse(e6.stack);
+FuzzerInjectionPoint(6);
+}
+FuzzerInjectionPoint(7);

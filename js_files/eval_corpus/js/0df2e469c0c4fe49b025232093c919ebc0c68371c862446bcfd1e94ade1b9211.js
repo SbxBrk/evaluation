@@ -1,0 +1,16 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v0 = [536870888,-3];
+FuzzerInjectionPoint(2);
+v0.fill();
+FuzzerInjectionPoint(3);
+const v5 = new BigUint64Array(64);
+FuzzerInjectionPoint(4);
+Object.defineProperty(v5, 1, { writable: true, configurable: true, enumerable: true, value: v0.join(1073741825) });
+FuzzerInjectionPoint(5);
+Object.defineProperty(v5, 2, { writable: true, configurable: true, enumerable: true, value: "1086" });
+FuzzerInjectionPoint(6);
+v5["sort"]();
+FuzzerInjectionPoint(7);

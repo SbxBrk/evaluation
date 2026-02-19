@@ -1,0 +1,143 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v3 = /(x)(x)(x)\3*[x\dz]/udsgiy;
+
+/[a\bc]/mvgiy;
+
+const v5 = /a\nb\bcEV/mvi;
+
+[64,-256,-9223372036854775808,4294967296,-16064626,4294967295,1452529447,257];
+
+[536870887];
+
+[1,-4096,-23482,-9223372036854775808,-45016,-268435456];
+
+new Date();
+
+new Uint8ClampedArray(2);
+
+new Uint8Array(129);
+
+new Int16Array(3668);
+
+function f20() {
+
+    function F21(a23, a24, a25) {
+
+        if (!new.target) { throw 'must be called with new'; }
+
+        function f26(a27) {
+
+            function F28() {
+
+                if (!new.target) { throw 'must be called with new'; }
+
+                try {
+
+                    let g = v3;
+
+                    let v31 = new WebAssembly.Global({ value: "i64", mutable: true }, 34250n);
+
+                    this.valueOf = f20;
+
+                    g >>>= v5;
+
+                    const v32 = %WasmArray();
+
+                    const v33 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+                        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x01,
+
+                        0x00, 0x03, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05, 0x01, 0x00,
+
+                        0x06, 0x01, 0x00, 0x07, 0x01, 0x00, 0x09, 0x01, 0x00, 0x0A,
+
+                        0x01, 0x00,
+
+                    ])));
+
+                    const v34 = v33.exports;
+
+                    function f35(a36, a37, a38, a39) {
+
+                        a36 + a39;
+
+                        return a36;
+
+                    }
+
+                    f35(f35, this, v34, v34);
+
+                } catch(e42) {
+
+                    F28.stack;
+
+                }
+
+            }
+
+            const v46 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+                0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x0E,
+
+                0x01, 0x60, 0x0A, 0x7E, 0x7F, 0x7F, 0x7D, 0x7C, 0x7E, 0x7D,
+
+                0x7F, 0x7E, 0x7E, 0x00, 0x03, 0x01, 0x00, 0x04, 0x01, 0x00,
+
+                0x05, 0x03, 0x01, 0x00, 0x04, 0x0D, 0x03, 0x01, 0x00, 0x00,
+
+                0x06, 0x01, 0x00, 0x07, 0x01, 0x00, 0x09, 0x01, 0x00, 0x0A,
+
+                0x01, 0x00,
+
+            ])));
+
+            v46.exports;
+
+            new F28();
+
+            return f26;
+
+        }
+
+        f26(f26);
+
+    }
+
+    const v50 = new F21(F21, v5, F21);
+
+    return v50;
+
+}
+
+const v54 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x09,
+
+    0x02, 0x60, 0x00, 0x01, 0x6F, 0x60, 0x01, 0x7C, 0x00, 0x02,
+
+    0x18, 0x01, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+    0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+    0x76, 0x32, 0x30, 0x00, 0x00, 0x03, 0x02, 0x01, 0x01, 0x04,
+
+    0x01, 0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06,
+
+    0x01, 0x02, 0x77, 0x30, 0x00, 0x01, 0x09, 0x01, 0x00, 0x0A,
+
+    0x0A, 0x01, 0x08, 0x01, 0x01, 0x6F, 0x10, 0x00, 0x21, 0x01,
+
+    0x0B,
+
+])),
+
+{ imports: {
+
+    import_0_v20: f20,
+
+} });
+
+v54.exports.w0(f20, f20, v54);

@@ -1,0 +1,8 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v1 = { __proto__: Array };
+FuzzerInjectionPoint(2);
+const v2 = { ...Array };
+FuzzerInjectionPoint(3);

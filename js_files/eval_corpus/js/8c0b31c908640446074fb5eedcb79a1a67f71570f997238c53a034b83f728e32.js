@@ -1,0 +1,18 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v3 = new Float64Array(1621);
+FuzzerInjectionPoint(2);
+function f4() {
+FuzzerInjectionPoint(3);
+    return -128.5953075005251;
+FuzzerInjectionPoint(4);
+}
+FuzzerInjectionPoint(5);
+v3[Symbol.toPrimitive] = f4;
+FuzzerInjectionPoint(6);
+v3[1] = v3;
+FuzzerInjectionPoint(7);
+v3.sort();
+FuzzerInjectionPoint(8);

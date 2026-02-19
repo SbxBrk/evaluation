@@ -1,0 +1,363 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f0() {
+
+}
+
+function f1() {
+
+    const v10 = {
+
+        set g(a3) {
+
+            let v4;
+
+            try { v4 = a3.compile(f0, a3, a3, f0); } catch (e) {}
+
+            try {
+
+                super.m(f0, v4, v4, f0, this);
+
+            } catch(e6) {
+
+            }
+
+        },
+
+        d: f0,
+
+        get e() {
+
+            try {
+
+                this.trimRight(this, f0, f0, f0);
+
+            } catch(e9) {
+
+            }
+
+            return f0;
+
+        },
+
+    };
+
+    return v10;
+
+}
+
+f1();
+
+f1();
+
+f1();
+
+let v17 = -101373.08443131251;
+
+function f20() {
+
+    return -1.0850950244816377e+308;
+
+}
+
+function f22() {
+
+    const v24 = new Uint8ClampedArray();
+
+    function f25() {
+
+        return f22;
+
+    }
+
+    function f26(a27) {
+
+        return a27;
+
+    }
+
+    Object.defineProperty(v24, "valueOf", { configurable: true, enumerable: true, get: f25, set: f26 });
+
+    v24[0];
+
+    return f22;
+
+}
+
+new Float32Array(1024);
+
+v17 ^= v17;
+
+/\x01va\S8C(ab|cde)+/mdvsgi;
+
+/\u{12345}\u{23456}+/vsg;
+
+/[ya(?=bbb|bb)c]/uiy;
+
+const v40 = f20 / 9007199254740992;
+
+1024 || v40;
+
+1024 ^ v40;
+
+g = 2496;
+
+function f45(a46, a47, a48) {
+
+    const v50 = ArrayBuffer.isView();
+
+    try {
+
+    const t0 = "p";
+
+    t0(a48, v50);
+
+    } catch (e) {}
+
+    return f45;
+
+}
+
+const t59 = f45();
+
+t59();
+
+~1024;
+
+const t60 = 512;
+
+t60.d = 1024;
+
+[1914820820,257,0,-1124393214,1073741824];
+
+[1091337680,-9449,12,2,3,9,-16,127];
+
+new Float64Array();
+
+function F62(a64, a65, a66, a67) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.e = a67;
+
+}
+
+new F62();
+
+new F62();
+
+new F62();
+
+[5.0,1.0];
+
+[-0.0,-2.2250738585072014e-308,-1.7976931348623157e+308,-0.0,-2.220446049250313e-16,-647839.7581063225,3.0,-2.2250738585072014e-308,1000000000000.0,-Infinity];
+
+[8.632570793301876e+307,-913.854632445934,1.018735056034628e+308,-2.2250738585072014e-308,-275433.27376726584,-Infinity];
+
+new Int8Array(2252);
+
+function f81(a82, a83) {
+
+    return 21001;
+
+}
+
+[7,4294967297,268435440,512,64,9];
+
+[65536,-12,787,-2147483648,-2147483649,1073741824,-10,7,-65535,-1];
+
+[48320,59115,39974,-1788257466,-52568,3,536870887,4294967297,268435439,16];
+
+function F87(a89, a90, a91) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.f = a90;
+
+}
+
+new F87();
+
+new F87(0.3118687087299744);
+
+new F87();
+
+const v97 = [2147483648,512,-9,14660,0,-9223372036854775808,-268435456,-2147483648,0];
+
+v97 << v97;
+
+const v99 = [-128,1,-4294967296];
+
+v99 ?? v99;
+
+const v103 = new Int32Array();
+
+v103.lastIndexOf();
+
+const v107 = new Uint16Array();
+
+v107.join();
+
+new Uint16Array();
+
+function f116() {
+
+    const v119 = {
+
+        set d(a118) {
+
+        },
+
+    };
+
+}
+
+const v120 = [1429948797,-12965583,-1765297828,-1105113881,127];
+
+function f121(a122, a123) {
+
+    return { __proto__: a123 };
+
+}
+
+function f125() {
+
+    v120.push(~f121);
+
+    return f125;
+
+}
+
+class C128 extends f116 {
+
+    d = f116;
+
+}
+
+/(?=a){9,10}aH0a(?!bbb|bb)cSe90/gi;
+
+gc();
+
+/SnLa.Aa(?!bbb|bb)c*/dvgiy;
+
+let v137 = WebAssembly.JSTag;
+
+let v138 = new WebAssembly.Tag({parameters: ["f32", "i32"]});
+
+const v178 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x28,
+
+    0x06, 0x60, 0x00, 0x00, 0x60, 0x02, 0x7D, 0x7F, 0x00, 0x60,
+
+    0x05, 0x7C, 0x7F, 0x7C, 0x7E, 0x7E, 0x00, 0x60, 0x05, 0x7C,
+
+    0x7F, 0x7E, 0x7F, 0x7E, 0x00, 0x60, 0x05, 0x7D, 0x7F, 0x7E,
+
+    0x7D, 0x7F, 0x00, 0x60, 0x04, 0x7D, 0x7F, 0x7C, 0x7D, 0x00,
+
+    0x02, 0x1A, 0x01, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74,
+
+    0x73, 0x0D, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30,
+
+    0x5F, 0x76, 0x31, 0x33, 0x38, 0x04, 0x00, 0x01, 0x03, 0x02,
+
+    0x01, 0x05, 0x04, 0x01, 0x00, 0x05, 0x01, 0x00, 0x0D, 0x07,
+
+    0x03, 0x00, 0x02, 0x00, 0x03, 0x00, 0x04, 0x06, 0x01, 0x00,
+
+    0x07, 0x06, 0x01, 0x02, 0x77, 0x30, 0x00, 0x00, 0x09, 0x01,
+
+    0x00, 0x0A, 0xC2, 0x01, 0x01, 0xBF, 0x01, 0x17, 0x01, 0x7C,
+
+    0x01, 0x7C, 0x01, 0x7C, 0x01, 0x7C, 0x01, 0x7C, 0x01, 0x7E,
+
+    0x01, 0x7F, 0x01, 0x7B, 0x01, 0x7B, 0x01, 0x7E, 0x01, 0x7F,
+
+    0x01, 0x7E, 0x01, 0x7F, 0x01, 0x7C, 0x01, 0x7F, 0x01, 0x7D,
+
+    0x01, 0x7E, 0x01, 0x7E, 0x01, 0x7C, 0x01, 0x7F, 0x01, 0x7C,
+
+    0x01, 0x7D, 0x01, 0x7F, 0x44, 0x00, 0x00, 0x00, 0x00, 0x00,
+
+    0x00, 0xF0, 0xFF, 0x21, 0x04, 0x44, 0xFD, 0x02, 0x14, 0x6C,
+
+    0xB7, 0xC9, 0xE2, 0x3F, 0x21, 0x05, 0x44, 0x00, 0x00, 0x00,
+
+    0x00, 0x00, 0x00, 0x14, 0xC0, 0x21, 0x06, 0x44, 0x4E, 0x59,
+
+    0xF6, 0x2A, 0x13, 0x08, 0xE7, 0xFF, 0x21, 0x07, 0x44, 0x78,
+
+    0x9E, 0x12, 0x15, 0x62, 0xEF, 0xC9, 0xFF, 0x21, 0x08, 0x20,
+
+    0x02, 0xFC, 0x06, 0x21, 0x09, 0x20, 0x03, 0xFC, 0x01, 0x21,
+
+    0x0A, 0xFD, 0x0C, 0xFD, 0xBB, 0x57, 0xEE, 0xB2, 0x9B, 0x32,
+
+    0xBB, 0xA0, 0x84, 0xB9, 0x5C, 0xC5, 0xEA, 0x0A, 0x16, 0x21,
+
+    0x0B, 0x20, 0x0B, 0x20, 0x0B, 0xFD, 0xD7, 0x01, 0x01, 0x21,
+
+    0x0C, 0x06, 0x00, 0x07, 0x02, 0x21, 0x0D, 0x21, 0x0E, 0x21,
+
+    0x0F, 0x21, 0x10, 0x21, 0x11, 0x07, 0x00, 0x21, 0x12, 0x21,
+
+    0x13, 0x07, 0x01, 0x21, 0x14, 0x21, 0x15, 0x21, 0x16, 0x21,
+
+    0x17, 0x21, 0x18, 0x19, 0x0B, 0x43, 0x71, 0xC2, 0x2C, 0x4E,
+
+    0x21, 0x19, 0x20, 0x19, 0xA9, 0x21, 0x1A, 0x0B,
+
+])),
+
+{ imports: {
+
+    import_0_v138: v138,
+
+} });
+
+const v179 = v178.exports;
+
+class C180 {
+
+    static toString(a182, a183, a184, a185) {
+
+        super.c;
+
+    }
+
+}
+
+v179.w0();
+
+const t190 = [];
+
+t190[10] = [-26408];
+
+Uint16Array.d = Uint16Array;
+
+function f192() {
+
+    while (0 < 1) {
+
+        for (let v196 = 0; v196 < 32; v196++) {
+
+        }
+
+        class C197 {
+
+        }
+
+    }
+
+}
+
+function f198(a199, a200, a201, a202) {
+
+}
+
+for (let v203 = 0; v203 < 5; v203++) {
+
+}

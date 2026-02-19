@@ -1,0 +1,109 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+new WeakSet();
+FuzzerInjectionPoint(2);
+new BigInt64Array(2529);
+FuzzerInjectionPoint(3);
+new Int8Array(178088607);
+FuzzerInjectionPoint(4);
+598834928n ^ 598834928n;
+FuzzerInjectionPoint(5);
+const v17 = new Array(143);
+FuzzerInjectionPoint(6);
+v17.length;
+FuzzerInjectionPoint(7);
+6 * 6;
+FuzzerInjectionPoint(8);
+const v24 = ("m").split("m");
+FuzzerInjectionPoint(9);
+v24.f = v24;
+FuzzerInjectionPoint(10);
+function f25() {
+FuzzerInjectionPoint(11);
+    return f25;
+FuzzerInjectionPoint(12);
+}
+FuzzerInjectionPoint(13);
+function f26(a27, a28, a29) {
+FuzzerInjectionPoint(14);
+    return f26;
+FuzzerInjectionPoint(15);
+}
+FuzzerInjectionPoint(16);
+const v32 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x17,
+
+    0x03, 0x60, 0x03, 0x6F, 0x6F, 0x6F, 0x01, 0x70, 0x60, 0x00,
+
+    0x01, 0x70, 0x60, 0x08, 0x7C, 0x7E, 0x7E, 0x7D, 0x7E, 0x7E,
+
+    0x7E, 0x7F, 0x00, 0x02, 0x2F, 0x02, 0x07, 0x69, 0x6D, 0x70,
+
+    0x6F, 0x72, 0x74, 0x73, 0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72,
+
+    0x74, 0x5F, 0x30, 0x5F, 0x76, 0x32, 0x36, 0x00, 0x00, 0x07,
+
+    0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0C, 0x69, 0x6D,
+
+    0x70, 0x6F, 0x72, 0x74, 0x5F, 0x31, 0x5F, 0x76, 0x32, 0x35,
+
+    0x00, 0x01, 0x03, 0x01, 0x00, 0x04, 0x04, 0x01, 0x70, 0x00,
+
+    0x0A, 0x05, 0x01, 0x00, 0x0D, 0x03, 0x01, 0x00, 0x02, 0x06,
+
+    0x01, 0x00, 0x07, 0x07, 0x01, 0x03, 0x77, 0x74, 0x30, 0x01,
+
+    0x00, 0x09, 0x0D, 0x01, 0x02, 0x00, 0x41, 0x00, 0x0B, 0x00,
+
+    0x05, 0x00, 0x00, 0x01, 0x01, 0x00, 0x0A, 0x01, 0x00,
+
+])),
+
+{ imports: {
+
+    import_0_v26: f26,
+
+    import_1_v25: f25,
+
+} });
+FuzzerInjectionPoint(35);
+Float32Array.prototype = Float32Array;
+FuzzerInjectionPoint(36);
+function f36() {
+FuzzerInjectionPoint(37);
+    return {};
+FuzzerInjectionPoint(38);
+}
+FuzzerInjectionPoint(39);
+async function f38(a39, a40) {
+FuzzerInjectionPoint(40);
+    for (let v41 = 0; v41 < 100; v41++) {
+FuzzerInjectionPoint(41);
+    }
+FuzzerInjectionPoint(42);
+}
+FuzzerInjectionPoint(43);
+class C42 extends Uint16Array {
+
+    #o(a44, a45, a46) {
+FuzzerInjectionPoint(45);
+        function f47() {
+FuzzerInjectionPoint(46);
+        }
+FuzzerInjectionPoint(47);
+    }
+
+    static {
+FuzzerInjectionPoint(49);
+        if (6) {
+FuzzerInjectionPoint(50);
+        }
+FuzzerInjectionPoint(51);
+    }
+
+}
+FuzzerInjectionPoint(53);
+new Date(("IQpF4").repeat(), C42);

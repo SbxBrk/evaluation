@@ -1,0 +1,21 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+-402656488 >= 128n;
+FuzzerInjectionPoint(2);
+const v6 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x01,
+
+    0x00, 0x03, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05, 0x01, 0x00,
+
+    0x06, 0x01, 0x00, 0x07, 0x01, 0x00, 0x09, 0x01, 0x00, 0x0A,
+
+    0x01, 0x00,
+
+])));
+FuzzerInjectionPoint(8);
+const v7 = v6?.constructor;
+FuzzerInjectionPoint(9);
+try { new v7(-402656488); } catch (e) {}

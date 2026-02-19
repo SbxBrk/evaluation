@@ -1,0 +1,80 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f1() {
+FuzzerInjectionPoint(2);
+    -4294967295 < -4294967295;
+FuzzerInjectionPoint(3);
+    const v4 = { a: -4294967295 };
+FuzzerInjectionPoint(4);
+    v4.a;
+FuzzerInjectionPoint(5);
+    const v6 = v4.a;
+FuzzerInjectionPoint(6);
+    let v7 = v6 ^ v6;
+FuzzerInjectionPoint(7);
+    v7++;
+FuzzerInjectionPoint(8);
+    const v9 = v7 / v7;
+FuzzerInjectionPoint(9);
+    v9 >>> v9;
+FuzzerInjectionPoint(10);
+    const v11 = v9 >>> v9;
+FuzzerInjectionPoint(11);
+    function f12(a13, a14, a15, a16) {
+FuzzerInjectionPoint(12);
+        a13 ?? a13;
+FuzzerInjectionPoint(13);
+        a15 ?? a15;
+FuzzerInjectionPoint(14);
+        const v19 = a13 ?? a13;
+FuzzerInjectionPoint(15);
+        v19 ?? v19;
+FuzzerInjectionPoint(16);
+        v19 ?? v19;
+FuzzerInjectionPoint(17);
+        const v22 = a14 ?? a14;
+FuzzerInjectionPoint(18);
+        const v23 = v22 ?? v22;
+FuzzerInjectionPoint(19);
+        v23 ?? v23;
+FuzzerInjectionPoint(20);
+        const v25 = a16 ?? a16;
+FuzzerInjectionPoint(21);
+        v25 / v25;
+FuzzerInjectionPoint(22);
+        %OptimizeFunctionOnNextCall(f1);
+FuzzerInjectionPoint(23);
+        Uint8ClampedArray.d = Uint8ClampedArray;
+FuzzerInjectionPoint(24);
+        const v28 = a14 ?? a14;
+FuzzerInjectionPoint(25);
+        const v29 = v28 ?? v28;
+FuzzerInjectionPoint(26);
+        v29 ?? v29;
+FuzzerInjectionPoint(27);
+        const v31 = v28 ?? v28;
+FuzzerInjectionPoint(28);
+        const v32 = v31 ?? v31;
+FuzzerInjectionPoint(29);
+        v32 ?? v32;
+FuzzerInjectionPoint(30);
+        a13 > a13;
+FuzzerInjectionPoint(31);
+        return 13;
+FuzzerInjectionPoint(32);
+    }
+FuzzerInjectionPoint(33);
+    f12.call();
+FuzzerInjectionPoint(34);
+    f12(v11, 13);
+FuzzerInjectionPoint(35);
+}
+FuzzerInjectionPoint(36);
+f1();
+FuzzerInjectionPoint(37);
+f1();
+FuzzerInjectionPoint(38);
+f1();
+FuzzerInjectionPoint(39);

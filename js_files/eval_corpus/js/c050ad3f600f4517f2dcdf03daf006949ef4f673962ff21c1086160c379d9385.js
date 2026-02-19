@@ -1,0 +1,11 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+Int32Array[2] = 268435440;
+
+const t1 = constructor().Float16Array;
+
+const v5 = new t1(Int32Array);
+
+v5.includes(v5[2]);

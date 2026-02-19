@@ -1,0 +1,10 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v1 = new Int32Array();
+FuzzerInjectionPoint(2);
+const v3 = this.Atomics;
+FuzzerInjectionPoint(3);
+try { v3.wait(v1); } catch (e) {}
+FuzzerInjectionPoint(4);

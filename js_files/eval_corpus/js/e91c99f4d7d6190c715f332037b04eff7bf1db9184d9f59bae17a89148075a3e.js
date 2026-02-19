@@ -1,0 +1,8 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v2 = 9007199254740991 / 0.2446138178379268;
+FuzzerInjectionPoint(2);
+v2.toLocaleString(v2, 0.2446138178379268);
+FuzzerInjectionPoint(3);

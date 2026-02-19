@@ -1,0 +1,145 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f0() {
+FuzzerInjectionPoint(2);
+    return f0;
+FuzzerInjectionPoint(3);
+}
+FuzzerInjectionPoint(4);
+function f1(a2, a3) {
+FuzzerInjectionPoint(5);
+    return a2;
+FuzzerInjectionPoint(6);
+}
+FuzzerInjectionPoint(7);
+function f7() {
+FuzzerInjectionPoint(8);
+    return "test";
+FuzzerInjectionPoint(9);
+}
+FuzzerInjectionPoint(10);
+function f8(a9, a10, a11) {
+FuzzerInjectionPoint(11);
+    const v12 = a10 ?? a10;
+FuzzerInjectionPoint(12);
+    function f13(a14, a15, a16) {
+FuzzerInjectionPoint(13);
+        return f7;
+FuzzerInjectionPoint(14);
+    }
+FuzzerInjectionPoint(15);
+    const v17 = a10 ?? a10;
+FuzzerInjectionPoint(16);
+    try { v17(); } catch (e) {}
+FuzzerInjectionPoint(17);
+    const v19 = v17 ?? v17;
+FuzzerInjectionPoint(18);
+    const v20 = a10 ?? a10;
+FuzzerInjectionPoint(19);
+    const t18 = "test";
+FuzzerInjectionPoint(20);
+    t18[1073741824] = v20;
+FuzzerInjectionPoint(21);
+    try { v20(); } catch (e) {}
+FuzzerInjectionPoint(22);
+    const v22 = a10 ?? a10;
+FuzzerInjectionPoint(23);
+    try { v22.from(0, v20); } catch (e) {}
+FuzzerInjectionPoint(24);
+    const v24 = new Float32Array();
+FuzzerInjectionPoint(25);
+    const t24 = v24.constructor;
+FuzzerInjectionPoint(26);
+    new t24();
+FuzzerInjectionPoint(27);
+    v24.includes();
+FuzzerInjectionPoint(28);
+    const v28 = v22 ?? v22;
+FuzzerInjectionPoint(29);
+    const v29 = v22 ?? v22;
+FuzzerInjectionPoint(30);
+    v29?.c;
+FuzzerInjectionPoint(31);
+    const v32 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x1D,
+
+        0x05, 0x60, 0x00, 0x01, 0x6F, 0x60, 0x03, 0x6F, 0x6F, 0x6F,
+
+        0x01, 0x70, 0x60, 0x00, 0x01, 0x70, 0x60, 0x02, 0x6F, 0x6F,
+
+        0x01, 0x6F, 0x60, 0x03, 0x6F, 0x6F, 0x6F, 0x01, 0x6F, 0x02,
+
+        0x70, 0x05, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+        0x0B, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+        0x76, 0x37, 0x00, 0x00, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72,
+
+        0x74, 0x73, 0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F,
+
+        0x31, 0x5F, 0x76, 0x31, 0x33, 0x00, 0x01, 0x07, 0x69, 0x6D,
+
+        0x70, 0x6F, 0x72, 0x74, 0x73, 0x0B, 0x69, 0x6D, 0x70, 0x6F,
+
+        0x72, 0x74, 0x5F, 0x32, 0x5F, 0x76, 0x30, 0x00, 0x02, 0x07,
+
+        0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0B, 0x69, 0x6D,
+
+        0x70, 0x6F, 0x72, 0x74, 0x5F, 0x33, 0x5F, 0x76, 0x31, 0x00,
+
+        0x03, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0B,
+
+        0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x34, 0x5F, 0x76,
+
+        0x38, 0x00, 0x04, 0x03, 0x01, 0x00, 0x04, 0x04, 0x01, 0x70,
+
+        0x00, 0x0A, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x07,
+
+        0x01, 0x03, 0x77, 0x74, 0x30, 0x01, 0x00, 0x09, 0x0D, 0x01,
+
+        0x02, 0x00, 0x41, 0x00, 0x0B, 0x00, 0x05, 0x00, 0x01, 0x02,
+
+        0x03, 0x04, 0x0A, 0x01, 0x00,
+
+    ])),
+
+    { imports: {
+
+        import_0_v7: f7,
+
+        import_1_v13: f13,
+
+        import_2_v0: f0,
+
+        import_3_v1: f1,
+
+        import_4_v8: f8,
+
+    } });
+FuzzerInjectionPoint(60);
+    v32.exports;
+FuzzerInjectionPoint(61);
+    ([-4.0,1000000000.0,370.4165869704243,-7.276126710574733,4.0,0.1597316824168873]).toLocaleString().charAt(v19);
+FuzzerInjectionPoint(62);
+    v29 ?? v29;
+FuzzerInjectionPoint(63);
+    v20 ?? v20;
+FuzzerInjectionPoint(64);
+    try { v22(0, 0, v17); } catch (e) {}
+FuzzerInjectionPoint(65);
+    f7(v28, v12);
+FuzzerInjectionPoint(66);
+    return Float32Array;
+FuzzerInjectionPoint(67);
+}
+FuzzerInjectionPoint(68);
+f8(Float32Array, 0, 0);
+FuzzerInjectionPoint(69);
+const v42 = f8(f7, f7);
+FuzzerInjectionPoint(70);
+%OptimizeFunctionOnNextCall(f8);
+FuzzerInjectionPoint(71);
+f8(v42, 0, f1);

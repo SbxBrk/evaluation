@@ -1,0 +1,60 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v2 = new Int8Array(229);
+FuzzerInjectionPoint(2);
+new BigInt64Array(533);
+FuzzerInjectionPoint(3);
+const v10 = ~v2;
+FuzzerInjectionPoint(4);
+v10 * v10;
+FuzzerInjectionPoint(5);
+BigInt64Array & -1000000.0;
+FuzzerInjectionPoint(6);
+Math.sqrt(v10);
+FuzzerInjectionPoint(7);
+new Float32Array(3);
+FuzzerInjectionPoint(8);
+new Uint32Array(16);
+FuzzerInjectionPoint(9);
+const v21 = new Uint8ClampedArray(145);
+FuzzerInjectionPoint(10);
+const v24 = new Int32Array(557);
+FuzzerInjectionPoint(11);
+function f25() {
+FuzzerInjectionPoint(12);
+    const v28 = typeof v2 === "object";
+FuzzerInjectionPoint(13);
+    Object.defineProperty(v2, "object", { get: f25, set: f25 });
+FuzzerInjectionPoint(14);
+    v28 % v24;
+FuzzerInjectionPoint(15);
+    const v32 = new Int8Array(1354);
+FuzzerInjectionPoint(16);
+    v32[921];
+FuzzerInjectionPoint(17);
+    return 1354;
+FuzzerInjectionPoint(18);
+}
+FuzzerInjectionPoint(19);
+f25();
+FuzzerInjectionPoint(20);
+v2[v24];
+FuzzerInjectionPoint(21);
+%VerifyType(v21);
+FuzzerInjectionPoint(22);
+[16,5];
+FuzzerInjectionPoint(23);
+[7,-536870912,5,1073741824,4294967295,-1644850332,1];
+FuzzerInjectionPoint(24);
+[-9223372036854775808,-460222919,9007199254740992,4,-1635,-34011,-1,-65536,-13];
+FuzzerInjectionPoint(25);
+f25();
+FuzzerInjectionPoint(26);
+f25();
+FuzzerInjectionPoint(27);
+%OptimizeMaglevOnNextCall(f25);
+FuzzerInjectionPoint(28);
+f25();
+FuzzerInjectionPoint(29);

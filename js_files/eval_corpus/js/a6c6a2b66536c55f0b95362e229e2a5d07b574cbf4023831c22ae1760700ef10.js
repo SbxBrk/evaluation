@@ -1,0 +1,169 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function F0() {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.g = this;
+
+    this.g = -9007199254740992;
+
+    this.b = -9007199254740992;
+
+    this.e = -9007199254740992;
+
+}
+
+const v3 = new F0();
+
+const v4 = new F0();
+
+delete v4[4096];
+
+let v7 = 268435456;
+
+let v8 = v7 / v7;
+
+v8++;
+
+Math.cbrt(v7);
+
+(v4 - v7) || v8;
+
+++v7;
+
+new F0();
+
+new Array(1);
+
+function F18(a20, a21) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.e = a20;
+
+    this.a = a21;
+
+}
+
+new F18(v3, v4);
+
+new F18(v4, v3);
+
+new F18(v3, v4);
+
+new Date();
+
+class C30 {
+
+    #b = 374419.07710431796;
+
+    static o(a32) {
+
+        try { ("object").includes(a32, a32); } catch (e) {}
+
+        super[C30];
+
+        const v35 = {};
+
+    }
+
+}
+
+function F36(a38, a39, a40) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    function f41(a42, a43) {
+
+        const v46 = {
+
+            p(a45) {
+
+            },
+
+        };
+
+        function f47() {
+
+        }
+
+        function F48(a50, a51, a52) {
+
+            if (!new.target) { throw 'must be called with new'; }
+
+        }
+
+    }
+
+}
+
+class C53 {
+
+    constructor(a55, a56) {
+
+        function f57(a58) {
+
+            function f59() {
+
+                do {
+
+                } while (2)
+
+            }
+
+            const v75 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+                0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x13,
+
+                0x03, 0x60, 0x06, 0x7F, 0x6F, 0x7C, 0x6F, 0x6F, 0x6F, 0x01,
+
+                0x7F, 0x60, 0x00, 0x01, 0x6F, 0x60, 0x01, 0x7C, 0x00, 0x02,
+
+                0x18, 0x01, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73,
+
+                0x0C, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F, 0x30, 0x5F,
+
+                0x76, 0x35, 0x39, 0x00, 0x01, 0x03, 0x02, 0x01, 0x02, 0x04,
+
+                0x01, 0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06,
+
+                0x01, 0x02, 0x77, 0x30, 0x00, 0x01, 0x09, 0x01, 0x00, 0x0A,
+
+                0x49, 0x01, 0x47, 0x0B, 0x01, 0x6F, 0x01, 0x7F, 0x01, 0x6F,
+
+                0x01, 0x6F, 0x01, 0x6F, 0x01, 0x7C, 0x01, 0x6F, 0x01, 0x7F,
+
+                0x01, 0x7F, 0x01, 0x7F, 0x01, 0x7F, 0x10, 0x00, 0x21, 0x01,
+
+                0x41, 0x00, 0x21, 0x02, 0x20, 0x02, 0x20, 0x01, 0x20, 0x00,
+
+                0x20, 0x01, 0x20, 0x01, 0x20, 0x01, 0x03, 0x00, 0x21, 0x03,
+
+                0x21, 0x04, 0x21, 0x05, 0x21, 0x06, 0x21, 0x07, 0x21, 0x08,
+
+                0x41, 0x01, 0x21, 0x09, 0x41, 0x0B, 0x21, 0x0A, 0x20, 0x0A,
+
+                0x0B, 0x21, 0x0B, 0x0B,
+
+            ])),
+
+            { imports: {
+
+                import_0_v59: f59,
+
+            } });
+
+        }
+
+        new Worker(f57, { type: "function" });
+
+    }
+
+}
+
+new C53(C53, C53);
+
+new C53();

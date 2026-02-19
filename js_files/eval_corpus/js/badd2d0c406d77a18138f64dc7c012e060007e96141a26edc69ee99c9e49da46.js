@@ -1,0 +1,28 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v3 = new Uint8ClampedArray(32);
+FuzzerInjectionPoint(2);
+function f4() {
+FuzzerInjectionPoint(3);
+    const v6 = ([4,-61572,9,1957989437,1073741824,128,-2])[1073741824];
+FuzzerInjectionPoint(4);
+    const v7 = v6 >>> v6;
+FuzzerInjectionPoint(5);
+    for (let v8 = 0; v8 < 5; v8++) {
+FuzzerInjectionPoint(6);
+        v3[v7] = v8;
+FuzzerInjectionPoint(7);
+    }
+FuzzerInjectionPoint(8);
+}
+FuzzerInjectionPoint(9);
+f4();
+FuzzerInjectionPoint(10);
+f4();
+FuzzerInjectionPoint(11);
+%OptimizeMaglevOnNextCall(f4);
+FuzzerInjectionPoint(12);
+f4();
+FuzzerInjectionPoint(13);

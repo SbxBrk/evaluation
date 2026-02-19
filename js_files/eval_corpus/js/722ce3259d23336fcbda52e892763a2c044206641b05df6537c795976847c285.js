@@ -1,0 +1,413 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+function f0() {
+
+    10 - 10;
+
+    const v23 = {
+
+        14: 1000.0,
+
+        m(a6, a7, a8) {
+
+            function f9() {
+
+                return a8;
+
+            }
+
+            function f10(a11) {
+
+                return f0;
+
+            }
+
+            Object.defineProperty(a7, "g", { enumerable: true, get: f9, set: f10 });
+
+            new a8();
+
+        },
+
+        65536: -1.0,
+
+        get g() {
+
+            let {"f":v14,} = this;
+
+            gc();
+
+            function f18() {
+
+                return 0.09745226094200876;
+
+            }
+
+            new BigInt64Array(2855);
+
+            try { v14.now(); } catch (e) {}
+
+            return 1000.0;
+
+        },
+
+        b: -1.0,
+
+    };
+
+    return v23;
+
+}
+
+const v24 = f0();
+
+function f26(a27) {
+
+    const v30 = Math.max(6, undefined);
+
+    v30 % v30;
+
+    return 6;
+
+}
+
+%OptimizeFunctionOnNextCall(f26);
+
+const v32 = f0();
+
+v32[65536] = v32;
+
+const v33 = f0();
+
+function f34() {
+
+    return v33;
+
+}
+
+51794 & 51794;
+
+14 * 14;
+
+function F40(a42, a43) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    const v44 = this?.__lookupSetter__;
+
+    try { new v44(v24); } catch (e) {}
+
+    a42 >>> a42;
+
+    a43 != a43;
+
+    this.h = a43;
+
+    this.c = v33;
+
+    this.f = 149090947;
+
+}
+
+F40.caller = F40;
+
+new F40(51794, 51794);
+
+new F40(51794, 149090947);
+
+new F40(51794, 14);
+
+const v53 = new Uint16Array(4092);
+
+const v54 = v53?.constructor;
+
+try { new v54(Uint16Array, F40, v53); } catch (e) {}
+
+const v58 = new Float32Array(10);
+
+v58[8];
+
+try { Uint32Array(Uint32Array, Uint32Array, Float32Array); } catch (e) {}
+
+const v63 = new Uint32Array(16);
+
+function F64(a66, a67, a68) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    a66++;
+
+    this.f = v63;
+
+}
+
+function f70() {
+
+    const v72 = new Int16Array();
+
+    ({}).constructor.freeze(v72);
+
+    return f70;
+
+}
+
+const v76 = new F64(4092, 10, Uint16Array);
+
+const v77 = new F64(10, 4092, v76);
+
+try { v77.toLocaleString(); } catch (e) {}
+
+new F64(4092, 16, Uint16Array);
+
+new Map();
+
+[-2.1790401039406664,-1000000000000.0,-5.0];
+
+[-823583.7398925978,0.45277384779716245,-5.278261418715148,5.430012424895445,-377398.1964260973,-951817.9005475176];
+
+const v87 = [0.0];
+
+const v88 = /abc+/mdvi;
+
+const v91 = {
+
+    ...149090947,
+
+    h: v88,
+
+    set a(a90) {
+
+    },
+
+};
+
+/(a\W)/viy;
+
+const v94 = {};
+
+v94.h = v94;
+
+Math.acos(29104);
+
+function F98(a100, a101, a102) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+    this.d = a101;
+
+}
+
+const v104 = { maxByteLength: 3287 };
+
+v104.a = v104;
+
+function f105(a106, a107) {
+
+    return a106;
+
+}
+
+try { f105.bind(v87); } catch (e) {}
+
+257 / 257;
+
+const v111 = { maxByteLength: 257 };
+
+for (let v113 = 0; v113 < 32; v113++) {
+
+}
+
+function F114() {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+}
+
+const v116 = new F114();
+
+gc();
+
+function F119(a121, a122, a123) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+}
+
+try { new F119(v111, v111, v111); } catch (e) {}
+
+const v125 = v116[1];
+
+class C126 extends F114 {
+
+    static n(a128, a129, a130) {
+
+    }
+
+    constructor(a132, a133) {
+
+        const v135 = new Date();
+
+        return v135;
+
+    }
+
+    static #p(a137) {
+
+    }
+
+}
+
+function* f138(a139, a140, a141) {
+
+    return v88;
+
+}
+
+function f142() {
+
+    function f143() {
+
+        try {
+
+            [1e-15,Infinity,-0.0,-303621.70858657337,1000000000000.0,5.0,500050.40443096077,306.37482963570915,-370693.81452324695,1e-15] / -31824;
+
+        } catch(e147) {
+
+        }
+
+        return f143;
+
+    }
+
+    f143();
+
+    %OptimizeMaglevOnNextCall(f143);
+
+    return f138;
+
+}
+
+const v149 = {};
+
+function f150() {
+
+    for (let v151 = 0; v151 < 5; v151++) {
+
+        function f152(a153, a154) {
+
+            return f152;
+
+        }
+
+    }
+
+    return v58;
+
+}
+
+-32012 != -32012;
+
+const v157 = -32012 / -32012;
+
+let v158 = WebAssembly.JSTag;
+
+const v159 = v158?.constructor;
+
+try { new v159(149090947); } catch (e) {}
+
+let v161 = new WebAssembly.Tag({parameters: ["f32"]});
+
+try { v161.constructor(v87); } catch (e) {}
+
+const v197 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x16,
+
+    0x05, 0x60, 0x00, 0x00, 0x60, 0x01, 0x7F, 0x01, 0x6F, 0x60,
+
+    0x01, 0x7D, 0x00, 0x60, 0x01, 0x6F, 0x00, 0x60, 0x02, 0x7C,
+
+    0x7F, 0x00, 0x02, 0x4B, 0x03, 0x07, 0x69, 0x6D, 0x70, 0x6F,
+
+    0x72, 0x74, 0x73, 0x0D, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74,
+
+    0x5F, 0x30, 0x5F, 0x76, 0x31, 0x31, 0x32, 0x00, 0x01, 0x07,
+
+    0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x73, 0x0D, 0x69, 0x6D,
+
+    0x70, 0x6F, 0x72, 0x74, 0x5F, 0x31, 0x5F, 0x76, 0x31, 0x36,
+
+    0x31, 0x04, 0x00, 0x02, 0x07, 0x69, 0x6D, 0x70, 0x6F, 0x72,
+
+    0x74, 0x73, 0x0D, 0x69, 0x6D, 0x70, 0x6F, 0x72, 0x74, 0x5F,
+
+    0x32, 0x5F, 0x76, 0x31, 0x35, 0x38, 0x04, 0x00, 0x03, 0x03,
+
+    0x02, 0x01, 0x04, 0x04, 0x01, 0x00, 0x05, 0x01, 0x00, 0x06,
+
+    0x01, 0x00, 0x07, 0x06, 0x01, 0x02, 0x77, 0x30, 0x00, 0x01,
+
+    0x09, 0x01, 0x00, 0x0A, 0xDC, 0x01, 0x01, 0xD9, 0x01, 0x1A,
+
+    0x01, 0x7F, 0x01, 0x7F, 0x01, 0x7F, 0x01, 0x7E, 0x01, 0x7E,
+
+    0x01, 0x7E, 0x01, 0x7D, 0x01, 0x7D, 0x01, 0x7D, 0x01, 0x7F,
+
+    0x01, 0x7F, 0x01, 0x7F, 0x01, 0x7D, 0x01, 0x7D, 0x01, 0x7E,
+
+    0x01, 0x7F, 0x01, 0x7D, 0x01, 0x7F, 0x01, 0x7C, 0x01, 0x6F,
+
+    0x01, 0x7C, 0x01, 0x7D, 0x01, 0x7E, 0x01, 0x6F, 0x01, 0x7F,
+
+    0x01, 0x7D, 0x41, 0x08, 0x21, 0x02, 0x41, 0x80, 0x80, 0x80,
+
+    0x80, 0x04, 0x21, 0x03, 0x41, 0xE1, 0xA0, 0xCE, 0xDA, 0x78,
+
+    0x21, 0x04, 0x42, 0xF0, 0xFF, 0xFF, 0xFF, 0x00, 0x21, 0x05,
+
+    0x42, 0x80, 0x7F, 0x21, 0x06, 0x42, 0x80, 0x80, 0x80, 0x80,
+
+    0x08, 0x21, 0x07, 0x43, 0x7D, 0x1D, 0x90, 0x26, 0x21, 0x08,
+
+    0x43, 0x00, 0x00, 0x80, 0x7F, 0x21, 0x09, 0x43, 0x28, 0x6B,
+
+    0x6E, 0x4E, 0x21, 0x0A, 0x41, 0x05, 0x21, 0x0B, 0x41, 0x82,
+
+    0x43, 0x21, 0x0C, 0x41, 0xE7, 0xFF, 0xFF, 0xFF, 0x01, 0x21,
+
+    0x0D, 0x20, 0x0C, 0xBE, 0x21, 0x0E, 0x20, 0x00, 0xB6, 0x21,
+
+    0x0F, 0x20, 0x0A, 0xFC, 0x04, 0x21, 0x10, 0x20, 0x0E, 0x20,
+
+    0x0F, 0x5D, 0x21, 0x11, 0x20, 0x00, 0xB6, 0x21, 0x12, 0x06,
+
+    0x00, 0x20, 0x08, 0xFC, 0x00, 0x21, 0x13, 0x20, 0x0A, 0xBB,
+
+    0x21, 0x14, 0x20, 0x02, 0x10, 0x00, 0x21, 0x15, 0x44, 0x00,
+
+    0x00, 0x00, 0x00, 0x00, 0x00, 0x60, 0x40, 0x21, 0x16, 0x07,
+
+    0x00, 0x21, 0x17, 0x42, 0xB5, 0xF7, 0x03, 0x21, 0x18, 0x07,
+
+    0x01, 0x21, 0x19, 0x41, 0x7E, 0x21, 0x1A, 0x43, 0x00, 0x00,
+
+    0x80, 0x3F, 0x21, 0x1B, 0x0B, 0x0B,
+
+])),
+
+{ imports: {
+
+    import_0_v112: Symbol,
+
+    import_1_v161: v161,
+
+    import_2_v158: v158,
+
+} });
+
+const v198 = v197.exports;
+
+try { v198.w0(v158, f70); } catch (e) {}
+
+v198.w0(v157, v125);

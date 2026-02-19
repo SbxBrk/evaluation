@@ -1,0 +1,42 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+new WeakSet();
+FuzzerInjectionPoint(2);
+[-3.0,1.0,-199.14121431626938];
+FuzzerInjectionPoint(3);
+[1.0,-1.3283687121713204e+308,1.6959275858780654,7.437581034289117,-2.2250738585072014e-308,1000000000.0,887.2301339828341,32.316434537852956];
+FuzzerInjectionPoint(4);
+const v8 = [5.0,-1.3665175526696902e+307];
+FuzzerInjectionPoint(5);
+const v10 = %WasmStruct();
+FuzzerInjectionPoint(6);
+const t5 = {};
+FuzzerInjectionPoint(7);
+t5.h = 64;
+FuzzerInjectionPoint(8);
+const t7 = {};
+FuzzerInjectionPoint(9);
+t7.f = "species";
+FuzzerInjectionPoint(10);
+const v13 = {};
+FuzzerInjectionPoint(11);
+v13.h = 64;
+FuzzerInjectionPoint(12);
+v13.f = "species";
+FuzzerInjectionPoint(13);
+v13.a = v8;
+FuzzerInjectionPoint(14);
+const v14 = {};
+FuzzerInjectionPoint(15);
+v14.h = 64;
+FuzzerInjectionPoint(16);
+v14.f = "species";
+FuzzerInjectionPoint(17);
+v14.e = v10;
+FuzzerInjectionPoint(18);
+[26919,0];
+FuzzerInjectionPoint(19);
+gc();
+FuzzerInjectionPoint(20);

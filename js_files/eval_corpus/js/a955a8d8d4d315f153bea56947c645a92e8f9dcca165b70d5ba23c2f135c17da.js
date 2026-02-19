@@ -1,0 +1,18 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+Uint8Array.numeric = 129;
+FuzzerInjectionPoint(2);
+function f2(a3, a4, a5) {
+FuzzerInjectionPoint(3);
+    const v10 = ("undefined").constructor.fromCharCode(undefined).concat(a4);
+FuzzerInjectionPoint(4);
+    v10.localeCompare(a5, a4, Uint8Array);
+FuzzerInjectionPoint(5);
+    return v10;
+FuzzerInjectionPoint(6);
+}
+FuzzerInjectionPoint(7);
+f2(f2, f2, f2);
+FuzzerInjectionPoint(8);

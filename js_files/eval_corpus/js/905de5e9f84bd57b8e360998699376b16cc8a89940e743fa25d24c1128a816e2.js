@@ -1,0 +1,127 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+class C3 {
+
+    static set a(a5) {
+
+        try { a5(this, 39770, -256, a5); } catch (e) {}
+
+        try { this.getHours(256, this); } catch (e) {}
+
+        try {
+
+            super.toString(-256);
+
+        } catch(e9) {
+
+        }
+
+    }
+
+    #a = 256;
+
+    static o(a11) {
+
+        this[256] = a11;
+
+        return WeakMap;
+
+    }
+
+}
+
+function F13(a15, a16, a17) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+}
+
+const v18 = {};
+
+for (let v19 = 0; v19 < 32; v19++) {
+
+}
+
+function F20() {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+}
+
+const v22 = new F20();
+
+gc();
+
+function F25(a27, a28, a29) {
+
+    if (!new.target) { throw 'must be called with new'; }
+
+}
+
+const v30 = v22[1];
+
+class C31 extends F20 {
+
+    static #p(a33) {
+
+    }
+
+}
+
+function* f34(a35, a36, a37) {
+
+}
+
+function f38() {
+
+}
+
+const v39 = {};
+
+function f40() {
+
+    for (let v41 = 0; v41 < 5; v41++) {
+
+        function f42(a43, a44) {
+
+        }
+
+    }
+
+}
+
+const v46 = -32012 / -32012;
+
+let v47 = WebAssembly.JSTag;
+
+let v48 = new WebAssembly.Tag({parameters: ["f32"]});
+
+const v58 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x06,
+
+    0x01, 0x60, 0x02, 0x7C, 0x7F, 0x00, 0x03, 0x02, 0x01, 0x00,
+
+    0x04, 0x01, 0x00, 0x05, 0x01, 0x00, 0x06, 0x01, 0x00, 0x07,
+
+    0x06, 0x01, 0x02, 0x77, 0x30, 0x00, 0x00, 0x09, 0x01, 0x00,
+
+    0x0A, 0x3B, 0x01, 0x39, 0x06, 0x01, 0x7F, 0x01, 0x7E, 0x01,
+
+    0x7D, 0x01, 0x7E, 0x01, 0x7F, 0x01, 0x7E, 0x41, 0x80, 0x80,
+
+    0x80, 0x80, 0x04, 0x21, 0x02, 0x42, 0x80, 0x80, 0x80, 0x80,
+
+    0x08, 0x21, 0x03, 0x43, 0x00, 0x00, 0x40, 0x40, 0x21, 0x04,
+
+    0x20, 0x04, 0xFC, 0x04, 0x21, 0x05, 0x20, 0x02, 0x20, 0x02,
+
+    0x70, 0x21, 0x06, 0x20, 0x05, 0x20, 0x05, 0x82, 0x21, 0x07,
+
+    0x0B,
+
+])));
+
+v58.exports.w0(v46, v30);

@@ -1,0 +1,183 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v0 = [];
+
+function f1() {
+
+    const v2 = {
+
+        h: v0,
+
+        __proto__: v0,
+
+        d: v0,
+
+        165: v0,
+
+        [v0]: v0,
+
+        a: v0,
+
+        e: v0,
+
+        f: v0,
+
+        b: v0,
+
+        c: v0,
+
+    };
+
+    return v2;
+
+}
+
+f1();
+
+f1();
+
+f1();
+
+let v11 = new Int16Array(3127);
+
+new Float64Array(4);
+
+class C15 {
+
+}
+
+try {
+
+    const v29 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+        0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x0C,
+
+        0x01, 0x60, 0x07, 0x7C, 0x7C, 0x7F, 0x7C, 0x7F, 0x7C, 0x7D,
+
+        0x01, 0x7E, 0x03, 0x02, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05,
+
+        0x01, 0x00, 0x06, 0x01, 0x00, 0x07, 0x06, 0x01, 0x02, 0x77,
+
+        0x30, 0x00, 0x00, 0x09, 0x01, 0x00, 0x0A, 0x41, 0x01, 0x3F,
+
+        0x05, 0x01, 0x7E, 0x01, 0x7B, 0x01, 0x7B, 0x01, 0x7B, 0x01,
+
+        0x7D, 0x42, 0x9C, 0xA5, 0x9B, 0x91, 0x7E, 0x21, 0x07, 0x20,
+
+        0x07, 0xFD, 0x12, 0x21, 0x08, 0xFD, 0x0C, 0x53, 0xE4, 0x20,
+
+        0xF4, 0xFB, 0xD9, 0x26, 0x93, 0xC1, 0x94, 0x50, 0xA6, 0x8F,
+
+        0x40, 0xBC, 0xFC, 0x21, 0x09, 0x20, 0x08, 0x20, 0x09, 0xFD,
+
+        0xF3, 0x01, 0x01, 0x21, 0x0A, 0x20, 0x06, 0x20, 0x06, 0x98,
+
+        0x21, 0x0B, 0x0B,
+
+    ])));
+
+} catch(e30) {
+
+}
+
+const v34 = ([4,-61572,9,1957989437,1073741824,128,-2])[4];
+
+const v36 = !(v34 == v34);
+
+v36 & v36;
+
+new Int32Array(16);
+
+new BigUint64Array();
+
+new Uint16Array();
+
+new BigUint64Array();
+
+const v51 = [];
+
+new Int8Array(118);
+
+new Uint16Array(118, v51, Uint16Array);
+
+const t61 = 1381;
+
+t61[594] = 1381;
+
+function f62(a63, a64, a65, a66) {
+
+    function f67(a68, a69, a70) {
+
+        const v74 = {
+
+            set b(a72) {
+
+                let v73;
+
+                try { v73 = a72(); } catch (e) {}
+
+                v11 = v73;
+
+            },
+
+        };
+
+        return v74;
+
+    }
+
+    f67(f67, f67, v11);
+
+    a64.e &= 2147483649;
+
+}
+
+16 | 16;
+
+function f81(a82, a83, a84) {
+
+    a83 + a83;
+
+    let v88 = new WebAssembly.Global({ value: "i32", mutable: false }, -11);
+
+    d8.test.FastCAPI;
+
+    -2.0 === -2.0;
+
+    const v94 = %WasmStruct();
+
+    268435456 + 268435456;
+
+}
+
+f81("function", 2.072569364505632e+307, 2147483649);
+
+BigUint64Array[f62] = 1772302001;
+
+const v103 = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([
+
+    0x00, 0x61, 0x73, 0x6D, 0x01, 0x00, 0x00, 0x00, 0x01, 0x01,
+
+    0x00, 0x03, 0x01, 0x00, 0x04, 0x01, 0x00, 0x05, 0x03, 0x01,
+
+    0x00, 0x05, 0x06, 0x01, 0x00, 0x07, 0x01, 0x00, 0x09, 0x01,
+
+    0x00, 0x0A, 0x01, 0x00,
+
+])));
+
+v103.exports;
+
+var c = f62;
+
+v51.slice();
+
+const v107 = [];
+
+v107.reverse();
+
+const v110 = new Worker(f81, { arguments: v107, type: "function" });
+
+v110.getMessage();

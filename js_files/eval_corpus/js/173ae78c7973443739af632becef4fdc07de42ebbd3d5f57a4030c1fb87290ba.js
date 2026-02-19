@@ -1,0 +1,20 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v1 = new Map();
+FuzzerInjectionPoint(2);
+function f2() {
+FuzzerInjectionPoint(3);
+    return ({ a: v1 }).a;
+FuzzerInjectionPoint(4);
+}
+FuzzerInjectionPoint(5);
+f2();
+FuzzerInjectionPoint(6);
+f2();
+FuzzerInjectionPoint(7);
+%OptimizeFunctionOnNextCall(f2);
+FuzzerInjectionPoint(8);
+f2();
+FuzzerInjectionPoint(9);

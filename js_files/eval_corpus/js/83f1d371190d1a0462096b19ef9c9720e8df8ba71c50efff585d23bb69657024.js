@@ -1,0 +1,33 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+class C3 {
+
+    a;
+
+}
+FuzzerInjectionPoint(4);
+const v4 = new C3();
+FuzzerInjectionPoint(5);
+const v8 = {
+
+    h: 352585565,
+
+    268435439: "128",
+
+    1864: "MAX_VALUE",
+
+    f: -59638,
+
+    set g(a7) {
+FuzzerInjectionPoint(11);
+    },
+
+    b: v4,
+
+    10000: 352585565,
+
+};
+FuzzerInjectionPoint(15);
+d8.serializer.serialize(v8);

@@ -1,0 +1,27 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v1 = [-1000000000.0,281579.8326599938];
+FuzzerInjectionPoint(2);
+v1.toJSON = -15;
+FuzzerInjectionPoint(3);
+const v2 = `
+FuzzerInjectionPoint(4);
+    /\u{12345}\u{23456}/dvi;
+FuzzerInjectionPoint(5);
+`;
+FuzzerInjectionPoint(6);
+const v7 = {
+
+    [v2]: v1,
+
+    get f() {
+FuzzerInjectionPoint(9);
+        try { JSON.stringify(this); } catch (e) {}
+FuzzerInjectionPoint(10);
+    },
+
+};
+FuzzerInjectionPoint(12);
+const v8 = { ...v7 };

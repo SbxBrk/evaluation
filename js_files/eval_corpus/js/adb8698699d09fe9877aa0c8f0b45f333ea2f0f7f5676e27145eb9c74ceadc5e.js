@@ -1,0 +1,12 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v0 = [-Infinity,-1000000000.0];
+FuzzerInjectionPoint(2);
+const v2 = ({}).constructor;
+FuzzerInjectionPoint(3);
+v2.seal(v0);
+FuzzerInjectionPoint(4);
+v2.freeze(v0);
+FuzzerInjectionPoint(5);

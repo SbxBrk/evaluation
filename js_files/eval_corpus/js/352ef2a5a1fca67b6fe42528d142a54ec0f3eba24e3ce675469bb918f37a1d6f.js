@@ -1,0 +1,42 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v2 = new Uint16Array(8);
+FuzzerInjectionPoint(2);
+const v8 = -536870887;
+FuzzerInjectionPoint(3);
+const v9 = -462177.5726757173 % v2;
+FuzzerInjectionPoint(4);
+Math.atanh(1752);
+FuzzerInjectionPoint(5);
++-462177.5726757173;
+FuzzerInjectionPoint(6);
+Math.cbrt(v8);
+FuzzerInjectionPoint(7);
+Math.sqrt(1752);
+FuzzerInjectionPoint(8);
+Math.log1p(-462177.5726757173);
+FuzzerInjectionPoint(9);
+new BigUint64Array(1752);
+FuzzerInjectionPoint(10);
+new Uint8Array(128);
+FuzzerInjectionPoint(11);
+[32151,3,-62646,-3745,-11,1073741823,9007199254740992,-1,65537,1681418136];
+FuzzerInjectionPoint(12);
+SyntaxError = v9;
+FuzzerInjectionPoint(13);
+[4294967297,33249,512,8,442372812,-1578616334,-57836];
+FuzzerInjectionPoint(14);
+[2147483647,4294967296,8];
+FuzzerInjectionPoint(15);
+let v27 = 0;
+FuzzerInjectionPoint(16);
+v27++;
+FuzzerInjectionPoint(17);
+const v31 = constructor().Realm;
+FuzzerInjectionPoint(18);
+v31.createAllowCrossRealmAccess(constructor, v27);
+FuzzerInjectionPoint(19);
+v31.dispose(v27);
+FuzzerInjectionPoint(20);

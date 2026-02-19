@@ -1,0 +1,8 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+("p").localeCompare(4294967295, 1381, 43280);
+FuzzerInjectionPoint(2);
+new BigInt64Array(638781084);
+FuzzerInjectionPoint(3);

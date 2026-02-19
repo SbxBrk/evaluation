@@ -1,0 +1,10 @@
+
+// ############ INJECTION START MARKER ############
+// Notify the fuzzer that we had control and we can start to mutated loads.
+FuzzerInjectionPoint(1);
+const v5 = new SharedArrayBuffer(212, { maxByteLength: 212 });
+FuzzerInjectionPoint(2);
+const v7 = new BigUint64Array(v5);
+FuzzerInjectionPoint(3);
+v7.lastIndexOf(36488n);
+FuzzerInjectionPoint(4);
