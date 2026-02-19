@@ -1,5 +1,5 @@
 # Evaluation Tooling
-This folder contains scripts and seed files necessary to reproduce the evaluation experiments presented in the paper. Before running any experiment, the fuzzer, the target (V8) and FuzzilliSbx must be built (see [Preparation](#Preparation) below). Each of the scripts provided in [./scripts](./scripts) is intended to be used inside the Docker-based development environment described in the [parent module](../README.md). Please note that the scripts are using [uv](https://github.com/astral-sh/uv) for dependency management and should therefore be executed using `uv run <script>`, which will automatically pull any dependencies needed.
+This folder contains scripts and seed files necessary to reproduce the evaluation experiments presented in the paper. Before running any experiment, the fuzzer, the target (V8) and FuzzilliSbx must be built (see [Preparation](#Preparation) below). Each of the scripts provided in [./scripts](./scripts) is intended to be used inside the Docker-based development environment described in the [parent module](https://github.com/SbxBrk/SbxBrk/blob/main/README.md). Please note that the scripts are using [uv](https://github.com/astral-sh/uv) for dependency management and should therefore be executed using `uv run <script>`, which will automatically pull any dependencies needed.
 
 In the following, the reproduction experiments are explained in detail. Please read all sections from top to bottom, since information mentioned in the previous section is not necessarily repeated in the latter.
 
@@ -10,6 +10,27 @@ Since running such experiments is typically infeasible for individuals, we split
 
 > [!WARNING]
 > The provided script allocates one physical core per fuzzer instance using CPU pinning via [`sched_setaffinity`](https://man7.org/linux/man-pages/man2/sched_setaffinity.2.html). Each script will check if there are enough available physical CPU cores that are not pinned and will refuse to run if there are not.
+
+## Citation
+If you use SbxBrk in your research, please cite our paper:
+```bibtex
+@inproceedings{10.1145/3719027.3765027,
+  author = {Bars, Nils and Bernhard, Lukas and Schloegel, Moritz and Holz, Thorsten},
+  title = {Empirical Security Analysis of Software-based Fault Isolation through Controlled Fault Injection},
+  year = {2025},
+  isbn = {9798400715259},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3719027.3765027},
+  doi = {10.1145/3719027.3765027},
+  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+  pages = {2639–2652},
+  numpages = {14},
+  keywords = {browser security, fuzzing, software-based fault isolation},
+  location = {Taipei, Taiwan},
+  series = {CCS '25}
+}
+```
 
 ## Preparation
 Make sure that you build all components as described in the top-level `README.md` file.
@@ -54,7 +75,7 @@ export ASAN_OPTIONS="symbolize=1:abort_on_error=1"
 /work/v8-build/out/fuzzing-build/d8 --fuzzing --sandbox-fuzzing --single-threaded --allow-natives-syntax --expose-gc
 ```
 
-Instead of manual replay, the `replay_crashes.sh` script can be used. This script takes the storage folder (passed above via`--storage`) as the only positional argument and replays all crashes found.
+Instead of manual replay, the `replay_crashes.sh` script can be used. This script takes the storage folder (passed above via `--storage`) as the only positional argument and replays all crashes found.
 ```sh
 ./replay_crashes.sh <storage>
 ```
@@ -75,7 +96,7 @@ Note that this would have to be run 10 times in total to get meaningful results 
 
 
 ## Coverage Experiment
-During the evaluation, the coverage of SbxBrk and FuzzilliSbx was measured (c.f. Section 5.2 and Figure 2). Similar to the previous experiment, this experiment comes in two flavors that differ in their computational resource requirements. In both cases, the goal is to execute SbxBrk and FuzzilliSbx and then compute the archived coverage over time.
+During the evaluation, the coverage of SbxBrk and FuzzilliSbx was measured (c.f. Section 5.2 and Figure 2). Similar to the previous experiment, this experiment comes in two flavors that differ in their computational resource requirements. In both cases, the goal is to execute SbxBrk and FuzzilliSbx and then compute the achieved coverage over time.
 
 
 ### #1 Reduced Resource Requirements (2304 CPU hours) (recommended)
@@ -99,7 +120,7 @@ done
 ```
 
 #### Computing the coverage
-In order to compute the coverage for a run that terminated, the `compute_raw_coverage.py` can be used. This script processes each found input via `afl-showmap`. Alongside each found file, another file with a `.afl_map.txt` suffix is stored that contains the edges coverage by the respective file.
+In order to compute the coverage for a run that terminated, the `compute_raw_coverage.py` can be used. This script processes each found input via `afl-showmap`. Alongside each found file, another file with a `.afl_map.txt` suffix is stored that contains the edges covered by the respective file.
 
 For starting the coverage computation, the following commands are used:
 ```sh
@@ -115,7 +136,7 @@ uv run compute_raw_coverage.py --fuzzer FuzzilliSbx --job 32  fuzzillisbx_covera
 When the raw coverage has been computed, the next step is to convert the raw data into coverage over time via the `process_raw_coverage.py` script:
 ```sh
 # The `--storage` and `--input-dir` typically take the same folder.
-# The passed folder must raw coverage data computed in the previous step.
+# The passed folder must contain raw coverage data computed in the previous step.
 
 # For SbxBrk
 uv run process_raw_coverage.py --storage sbxbrk_coverage_experiment_reduced-1 --input-dir sbxbrk_coverage_experiment_reduced-1
